@@ -60,5 +60,3 @@ Our goal is to recommend **data-driven strategies for app developers and busines
 *Aspiring Data Scientist*  
 
 ---
-
-
